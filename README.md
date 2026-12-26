@@ -18,6 +18,7 @@ Parte dos elementos iniciais usa assets gratuitos, mas estou adicionando modific
 
 - **Engine:** Godot Engine
 - **Arte:** Pixel art própria + assets gratuitos
+- **Apoio:** Inteligência artificial (IA) para ajustes e alterações no projeto
 - **Controle de versão:** Git e GitHub
 
 ---
