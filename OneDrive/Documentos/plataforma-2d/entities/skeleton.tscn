@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://c5cpmu8tmp1ts"]
+
+[ext_resource type="Texture2D" uid="uid://ypxwshdrq452" path="res://sprites/Sprite Pack 6/3 - Skeleton/Standing (32 x 32).png" id="1_20vpb"]
+[ext_resource type="Script" uid="uid://dexnar6kt2w0" path="res://scripts/skeleton.gd" id="1_yag7t"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yag7t"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_20vpb")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_fpmxe"]
+radius = 7.0
+height = 26.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yag7t"]
+size = Vector2(12, 26)
+
+[node name="Skeleton" type="CharacterBody2D" unique_id=873843610]
+collision_layer = 4
+script = ExtResource("1_yag7t")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1040730128]
+sprite_frames = SubResource("SpriteFrames_yag7t")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1978252357]
+position = Vector2(2, 3)
+shape = SubResource("CapsuleShape2D_fpmxe")
+
+[node name="Hitbox" type="Area2D" parent="." unique_id=639321222]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox" unique_id=1809907719]
+position = Vector2(2, 3)
+shape = SubResource("RectangleShape2D_yag7t")
+debug_color = Color(0.8649554, 0.22330639, 0.6951034, 0.41960785)
