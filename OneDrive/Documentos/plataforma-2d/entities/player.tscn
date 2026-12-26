@@ -78,17 +78,6 @@ region = Rect2(0, 0, 32, 32)
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_oprnr")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_8rie4")
-}],
-"loop": true,
-"name": &"dead",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
 "texture": ExtResource("2_qly61")
 }],
 "loop": false,
@@ -101,6 +90,17 @@ animations = [{
 }],
 "loop": true,
 "name": &"fall",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oprnr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8rie4")
+}],
+"loop": true,
+"name": &"hurt",
 "speed": 5.0
 }, {
 "frames": [{
@@ -188,7 +188,7 @@ shape = SubResource("CapsuleShape2D_u3f3p")
 z_index = 2
 position = Vector2(0, -2)
 sprite_frames = SubResource("SpriteFrames_i623q")
-animation = &"dead"
+animation = &"hurt"
 
 [node name="Hitbox" type="Area2D" parent="." unique_id=1680805283]
 
