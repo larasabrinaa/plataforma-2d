@@ -17,7 +17,7 @@ Parte dos elementos iniciais usa assets gratuitos, mas estou adicionando modific
 ## 💻 Tecnologias e recursos
 
 - **Engine:** Godot Engine
-- **Arte:** Pixel art própria + assets gratuitos
+- **Arte:** Pixel art própria (incluindo o sprite da personagem deslizando) + pacote de assets gratuitos do [GrafxKid](https://grafxkid.itch.io/)
 - **Apoio:** Inteligência artificial (IA) para ajustes e alterações no projeto
 - **Controle de versão:** Git e GitHub
 
