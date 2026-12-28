@@ -13,6 +13,7 @@
 [ext_resource type="PackedScene" uid="uid://pvxmbmc04c7m" path="res://entities/camera.tscn" id="9_jo4av"]
 [ext_resource type="PackedScene" uid="uid://dguv4gjjcupt6" path="res://entities/level_end.tscn" id="12_64es3"]
 [ext_resource type="PackedScene" uid="uid://c5cpmu8tmp1ts" path="res://entities/skeleton.tscn" id="13_kmspj"]
+[ext_resource type="PackedScene" uid="uid://dd12acfwadpp6" path="res://entities/spinning_bone.tscn" id="14_ja8kk"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_64es3"]
 texture = ExtResource("3_gwku7")
@@ -175,5 +176,8 @@ position = Vector2(571, 160)
 
 [node name="Skeleton2" parent="." unique_id=611347278 instance=ExtResource("13_kmspj")]
 position = Vector2(371, 129)
+
+[node name="SpinningBone" parent="." unique_id=315825270 instance=ExtResource("14_ja8kk")]
+position = Vector2(346, 132)
 
 [editable path="LevelEnd"]
