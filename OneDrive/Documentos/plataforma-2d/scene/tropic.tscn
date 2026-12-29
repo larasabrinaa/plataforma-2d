@@ -124,7 +124,4 @@ position = Vector2(678, 161)
 [node name="Skeleton3" parent="." unique_id=443715187 instance=ExtResource("11_t8vtq")]
 position = Vector2(282, 128)
 
-[node name="Skeleton" parent="." unique_id=873843610 instance=ExtResource("11_t8vtq")]
-position = Vector2(1015, 160)
-
 [editable path="LevelEnd"]
